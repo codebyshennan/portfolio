@@ -416,14 +416,12 @@ export default function PostDetail({ post, slug }) {
               <a href="https://byshennan.com" className="hover:underline">Shen Nan Wong</a>
             </p>
             <p className="text-sm text-neutral-500 dark:text-neutral-400 mt-1">
-              Sole engineer at{" "}
+              Lead Engineer at{" "}
+              <a href="https://shiftcontrol.io" target="_blank" rel="noopener noreferrer" className="hover:underline">ShiftControl</a>
+              , building an AI-native IT operations platform on Google Workspace.
+              Previously the sole engineer at{" "}
               <a href="https://iterative.vc" target="_blank" rel="noopener noreferrer" className="hover:underline">Iterative</a>
-              {" "}(early-stage VC fund, SEA & South Asia), building data infrastructure and AI systems for investment operations.
-              Runs{" "}
-              <a href="https://fracxional.com" target="_blank" rel="noopener noreferrer" className="hover:underline">fracxional</a>
-              {" "}for fractional CTO/CPO work and{" "}
-              <a href="https://w6w.site" target="_blank" rel="noopener noreferrer" className="hover:underline">wxrkflows</a>
-              {" "}for automation systems and operator training.
+              {" "}(early-stage VC fund, SEA & South Asia).
               Based in Ho Chi Minh City, Southeast Asia.
             </p>
           </div>
