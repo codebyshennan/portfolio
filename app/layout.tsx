@@ -78,8 +78,8 @@ const personSchema = {
   "@type": "Person",
   name: "Shen Nan Wong",
   url: "https://www.byshennan.com",
-  jobTitle: "Software Engineer, AI/Data",
-  worksFor: { "@type": "Organization", name: "Iterative", url: "https://iterative.vc" },
+  jobTitle: "Lead Engineer",
+  worksFor: { "@type": "Organization", name: "ShiftControl", url: "https://shiftcontrol.io" },
   sameAs: [
     "https://www.linkedin.com/in/wongshennan/",
     "https://github.com/codebyshennan",
