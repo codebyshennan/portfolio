@@ -24,7 +24,25 @@ interface Role {
 
 const timeline: Timeline[] = [
 	{
-		date: "2022 - Present",
+		date: "2026 - Present",
+		company: "ShiftControl",
+		logo: "https://www.google.com/s2/favicons?domain=shiftcontrol.io&sz=64",
+		link: "https://shiftcontrol.io/",
+		roles: [
+			{
+				position: "Lead Engineer",
+				description: [
+					"Engineering lead at an AI-native IT operations platform built natively on Google Workspace, helping small & mid-sized businesses manage employee access and SaaS spend without a dedicated IT team.",
+					"Scope spans identity & access management (SCIM, Google Workspace, JumpCloud), joiner–mover–leaver automation, SaaS lifecycle and licence-cost control, and controlled AI automation over ITSM workflows.",
+				],
+				technologies: [],
+				href: null,
+				hook: null,
+			},
+		],
+	},
+	{
+		date: "2024 - 2026",
 		company: "Iterative",
 		logo: "https://www.google.com/s2/favicons?domain=iterative.vc&sz=64",
 		link: "https://iterative.vc/",
