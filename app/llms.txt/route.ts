@@ -59,7 +59,7 @@ ${projectLines}
 - LinkedIn: https://www.linkedin.com/in/wongshennan/
 - GitHub: https://github.com/codebyshennan
 - Substack: https://byshennan.substack.com/${ventureContactLines}
-- Iterative: https://iterative.vc
+- ShiftControl: https://shiftcontrol.io
 `;
 
   return new Response(content, {
