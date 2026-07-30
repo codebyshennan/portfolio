@@ -6,17 +6,18 @@ export const avatar = me;
 export const about = (showXCollective = false) => {
   return (
     <>
-      Sole engineer at{" "}
+      Lead Engineer at{" "}
       <a
-        href="https://iterative.vc"
+        href="https://shiftcontrol.io"
         target="_blank"
         rel="noopener noreferrer"
         className="font-normal text-gray-400 dark:text-gray-500 hover:text-neutral-700 dark:hover:text-neutral-200"
       >
-        Iterative
+        ShiftControl
       </a>
-      , where I build the data infrastructure, internal tooling, and AI systems
-      that power our investment operations.
+      , where we build an AI-native IT operations platform on Google Workspace
+      so growing companies can manage access and SaaS spend without a dedicated
+      IT team.
       {showXCollective ? (
         <>
           <br /><br />
