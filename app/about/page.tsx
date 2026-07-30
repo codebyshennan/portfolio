@@ -7,7 +7,7 @@ import timeline from "lib/timeline";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "About Shen Nan, Wong - Builder-investor based in SEA. Sole engineer at Iterative, building data infrastructure, internal tooling, and AI systems for venture.",
+    "About Shen Nan, Wong - Builder-investor based in SEA. Lead Engineer at ShiftControl, building an AI-native IT operations platform for Google Workspace.",
   alternates: {
     canonical: "https://byshennan.com/about",
   },
