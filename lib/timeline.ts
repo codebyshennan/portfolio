@@ -149,7 +149,7 @@ const timeline: Timeline[] = [
 		],
 	},
 	{
-		date: "2021 - 2022",
+		date: "2023",
 		company: "ZOLO",
 		logo: "https://www.google.com/s2/favicons?domain=sayzolo.com&sz=64",
 		link: "https://www.sayzolo.com/",
