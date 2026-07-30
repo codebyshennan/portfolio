@@ -24,8 +24,8 @@ export function GET() {
     .join("\n");
 
   const summary = hideVentures
-    ? "Builder-investor based in Southeast Asia. Sole engineer at Iterative (iterative.vc), an early-stage VC fund investing across SEA and South Asia."
-    : "Builder-investor based in Southeast Asia. Sole engineer at Iterative (iterative.vc), an early-stage VC fund investing across SEA and South Asia. Runs x-collective across fracxional, wxrkflows, innxvate, and nxrratives.";
+    ? "Builder-investor based in Southeast Asia. Lead Engineer at ShiftControl (shiftcontrol.io), an AI-native IT operations platform for Google Workspace. Previously the sole engineer at Iterative (iterative.vc), an early-stage VC fund investing across SEA and South Asia."
+    : "Builder-investor based in Southeast Asia. Lead Engineer at ShiftControl (shiftcontrol.io), an AI-native IT operations platform for Google Workspace. Previously the sole engineer at Iterative (iterative.vc), an early-stage VC fund investing across SEA and South Asia. Runs x-collective across fracxional, wxrkflows, innxvate, and nxrratives.";
 
   const ventureContactLines = hideVentures
     ? ""
