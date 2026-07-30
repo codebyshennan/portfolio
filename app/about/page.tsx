@@ -31,7 +31,7 @@ export default async function AboutPage({
       <h1 className="font-bold text-3xl font-serif mb-5">About Me</h1>
       <p className="text-neutral-400 text-base -mt-1 mb-3">
         Hey, I'm Shen Nan. I'm a builder-investor based in Southeast Asia.
-        I'm the sole engineer at <strong className="text-neutral-300">Iterative</strong>, an early-stage fund investing across SEA and South Asia, where I build the data infrastructure, internal tooling, and AI systems that power our investment operations.
+        I'm the Lead Engineer at <strong className="text-neutral-300">ShiftControl</strong>, where we build an AI-native IT operations platform on Google Workspace so growing companies can manage access and SaaS spend without a dedicated IT team. Before that I was the sole engineer at <strong className="text-neutral-300">Iterative</strong>, an early-stage fund investing across SEA and South Asia, where I built the data infrastructure, internal tooling, and AI systems that powered its investment operations.
         {showXCollective ? (
           <>
             {" "}In parallel, I run <strong className="text-neutral-300">x-collective</strong> across fractional CTO/CPO work, automation systems, digital transformation, and career coaching.
