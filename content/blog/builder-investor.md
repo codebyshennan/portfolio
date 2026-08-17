@@ -34,3 +34,17 @@ This is where I write about the things I'm working through: data engineering pat
 If you're a founder building in the region, an engineer thinking about the builder-investor path, or just someone curious about what it looks like to run a one-person engineering team inside a venture fund, this is for you.
 
 You can find me at [byshennan.com](https://www.byshennan.com) or reach out directly. I'm always happy to talk shop.
+
+## FAQ
+
+### Who is Shen Nan Wong?
+Shen Nan Wong is a builder-investor based in Ho Chi Minh City, Southeast Asia. He is Lead Engineer at ShiftControl, previously served as the sole engineer at Iterative, and runs x-collective.
+
+### What is Fracxional?
+Fracxional is the fractional CTO and CPO brand within x-collective. The collective also includes wxrkflows for automation systems and operator training.
+
+### What does a builder-investor do?
+A builder-investor combines hands-on software engineering with investment judgment. Staying close to product architecture, technical trade-offs, and the realities of shipping software helps them evaluate companies and support founders with practical implementation experience.
+
+### What is Iterative?
+Iterative is an early-stage venture capital fund investing across Southeast Asia and South Asia. Shen Nan Wong previously served as its sole engineer, building data infrastructure, internal tools, and AI systems for investment operations.
