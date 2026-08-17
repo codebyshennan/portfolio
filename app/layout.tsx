@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     default: "Shen Nan, Wong",
     template: "%s | Shen Nan, Wong",
   },
-  description: "Builder-investor based in SEA. Data infrastructure, AI systems, and venture.",
+  description: "Consulting systems builder based in Southeast Asia. Fractional CTO/CPO work, production AI, automation, and technical due diligence.",
   keywords: [
     "data engineering",
     "AI systems",
@@ -31,7 +31,9 @@ export const metadata: Metadata = {
     ...(hideVentures ? [] : ["fracxional", "wxrkflows"]),
     "ShiftControl",
     "IT operations",
-    "builder-investor",
+    "fractional CTO",
+    "technical due diligence",
+    "consulting",
     "AI education",
     "automation",
   ],
@@ -40,7 +42,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Shen Nan, Wong",
-    description: "Builder-investor based in SEA. Data infrastructure, AI systems, and venture.",
+    description: "Consulting systems builder based in Southeast Asia. Fractional CTO/CPO work, production AI, automation, and technical due diligence.",
     url: "https://www.byshennan.com",
     siteName: "Shen Nan, Wong",
     images: [
@@ -66,7 +68,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     title: "Shen Nan, Wong",
-    description: "Builder-investor based in SEA. Data infrastructure, AI systems, and venture.",
+    description: "Consulting systems builder based in Southeast Asia. Fractional CTO/CPO work, production AI, automation, and technical due diligence.",
     card: "summary_large_image",
   },
   icons: {
@@ -79,7 +81,7 @@ const personSchema = {
   "@type": "Person",
   name: "Shen Nan Wong",
   url: "https://www.byshennan.com",
-  jobTitle: "Lead Engineer",
+  jobTitle: "Fractional CTO/CPO and Lead / Founding Engineer",
   worksFor: { "@type": "Organization", name: "ShiftControl", url: "https://shiftcontrol.io" },
   sameAs: [
     "https://www.linkedin.com/in/wongshennan/",

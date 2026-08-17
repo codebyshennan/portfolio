@@ -30,11 +30,15 @@ export default async function AboutPage({
     <section>
       <h1 className="font-bold text-3xl font-serif mb-5">About Me</h1>
       <p className="text-neutral-400 text-base -mt-1 mb-3">
-        Hey, I'm Shen Nan. I'm a builder-investor based in Southeast Asia.
-        I'm the Lead Engineer at <strong className="text-neutral-300">ShiftControl</strong>, where we build an AI-native IT operations platform on Google Workspace so growing companies can manage access and SaaS spend without a dedicated IT team. Before that I was the sole engineer at <strong className="text-neutral-300">Iterative</strong>, an early-stage fund investing across SEA and South Asia, where I built the data infrastructure, internal tooling, and AI systems that powered its investment operations.
+        Hey, I'm Shen Nan. I build operating systems for teams through
+        <strong className="text-neutral-300"> fracxional</strong> — fractional CTO/CPO
+        work, production AI, automation, and technical due diligence for startups,
+        funds, and operating teams. I'm also the Lead / Founding Engineer at
+        <strong className="text-neutral-300"> ShiftControl</strong>, where we build an
+        AI-native IT operations platform on Google Workspace.
         {showXCollective ? (
           <>
-            {" "}In parallel, I run <strong className="text-neutral-300">x-collective</strong> across fractional CTO/CPO work, automation systems, digital transformation, and career coaching.
+            {" "}The wider <strong className="text-neutral-300">x-collective</strong> also covers automation systems, digital transformation, and career coaching.
           </>
         ) : null}
       </p>
@@ -42,15 +46,16 @@ export default async function AboutPage({
         I'm drawn to deep technical product work and venture: building things that compound, then backing founders who do the same.
       </p>
       <a
-        href="https://www.papermark.com/view/cmholj83j0003l504yjnln5q0"
+        href="/resume-consulting.pdf"
+        download="shen-nan-wong-consulting-resume.pdf"
         target="_blank"
         rel="noopener noreferrer"
         className="inline-flex items-center px-4 py-2 text-sm font-medium text-gray-900 bg-white border border-gray-200 rounded-lg hover:bg-gray-100 hover:text-blue-700 focus:z-10 focus:ring-4 focus:outline-none focus:ring-gray-200 focus:text-blue-700 dark:bg-gray-800 dark:text-gray-200 dark:border-gray-600 dark:hover:text-white dark:hover:bg-gray-700 dark:focus:ring-gray-700 mb-4"
       >
-        View Resume
+        View consulting CV
         <svg
           className="w-3 h-3 ml-2"
-          aria-label="View Resume"
+          aria-label="View consulting CV"
           aria-hidden="true"
           fill="currentColor"
           viewBox="0 0 20 20"
