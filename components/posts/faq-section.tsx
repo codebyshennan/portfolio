@@ -54,13 +54,17 @@ export function FaqSection({ markdown }: { markdown: string }) {
           return (
             <div key={i}>
               <button
+                type="button"
                 onClick={() => setOpenIndex(isOpen ? null : i)}
+                aria-expanded={isOpen}
+                aria-controls={`faq-answer-${i}`}
                 className="w-full flex items-start justify-between gap-3 px-4 py-4 text-left hover:bg-neutral-50 dark:hover:bg-neutral-800/40 transition-colors cursor-pointer"
               >
                 <span className="text-sm font-medium text-neutral-900 dark:text-neutral-100 leading-snug">
                   {item.question}?
                 </span>
                 <svg
+                  aria-hidden="true"
                   xmlns="http://www.w3.org/2000/svg"
                   viewBox="0 0 20 20"
                   fill="currentColor"
@@ -70,8 +74,11 @@ export function FaqSection({ markdown }: { markdown: string }) {
                 </svg>
               </button>
 
-              {isOpen && (
-                <div className="px-4 pb-4 border-t border-neutral-100 dark:border-neutral-800/60">
+              <div
+                id={`faq-answer-${i}`}
+                hidden={!isOpen}
+                className="px-4 pb-4 border-t border-neutral-100 dark:border-neutral-800/60"
+              >
                   <ReactMarkdown
                     remarkPlugins={[remarkGfm]}
                     className="prose prose-sm prose-neutral dark:prose-invert mt-3 max-w-none"
@@ -92,8 +99,7 @@ export function FaqSection({ markdown }: { markdown: string }) {
                   >
                     {item.answerMarkdown}
                   </ReactMarkdown>
-                </div>
-              )}
+              </div>
             </div>
           );
         })}
