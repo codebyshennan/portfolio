@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     default: "Shen Nan, Wong",
     template: "%s | Shen Nan, Wong",
   },
-  description: "Consulting systems builder based in Southeast Asia. Fractional CTO/CPO work, production AI, automation, and technical due diligence.",
+  description: "Projects, writing and experiments from Shen Nan Wong, a builder in Singapore: production AI, automation and software.",
   keywords: [
     "data engineering",
     "AI systems",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Shen Nan, Wong",
-    description: "Consulting systems builder based in Southeast Asia. Fractional CTO/CPO work, production AI, automation, and technical due diligence.",
+    description: "Projects, writing and experiments from Shen Nan Wong, a builder in Singapore: production AI, automation and software.",
     url: "https://www.byshennan.com",
     siteName: "Shen Nan, Wong",
     images: [
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     title: "Shen Nan, Wong",
-    description: "Consulting systems builder based in Southeast Asia. Fractional CTO/CPO work, production AI, automation, and technical due diligence.",
+    description: "Projects, writing and experiments from Shen Nan Wong, a builder in Singapore: production AI, automation and software.",
     card: "summary_large_image",
   },
   icons: {
@@ -81,7 +81,7 @@ const personSchema = {
   "@type": "Person",
   name: "Shen Nan Wong",
   url: "https://www.byshennan.com",
-  jobTitle: "Fractional CTO/CPO and Lead / Founding Engineer",
+  jobTitle: "Lead / Founding Engineer",
   worksFor: { "@type": "Organization", name: "ShiftControl", url: "https://shiftcontrol.io" },
   sameAs: [
     "https://www.linkedin.com/in/wongshennan/",

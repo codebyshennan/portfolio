@@ -7,7 +7,7 @@ import timeline from "lib/timeline";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "About Shen Nan, Wong - Builder-investor based in SEA. Lead Engineer at ShiftControl, building an AI-native IT operations platform for Google Workspace.",
+    "About Shen Nan, Wong - builder based in Singapore. Lead Engineer at ShiftControl, building an AI-native IT operations platform for Google Workspace.",
   alternates: {
     canonical: "https://byshennan.com/about",
   },
@@ -30,11 +30,10 @@ export default async function AboutPage({
     <section>
       <h1 className="font-bold text-3xl font-serif mb-5">About Me</h1>
       <p className="text-neutral-400 text-base -mt-1 mb-3">
-        Hey, I'm Shen Nan. I build operating systems for teams through
-        <strong className="text-neutral-300"> fracxional</strong> — fractional CTO/CPO
-        work, production AI, automation, and technical due diligence for startups,
-        funds, and operating teams. I'm also the Lead / Founding Engineer at
-        <strong className="text-neutral-300"> ShiftControl</strong>, where we build an
+        Hey, I'm Shen Nan. This site is where I keep what I build and write:
+        projects, experiments and notes on production AI, automation and
+        software. I'm the Lead / Founding Engineer at
+        <strong className="text-neutral-300"> ShiftControl</strong>, building an
         AI-native IT operations platform on Google Workspace.
         {showXCollective ? (
           <>
@@ -44,6 +43,12 @@ export default async function AboutPage({
       </p>
       <p className="text-neutral-400 text-base mb-3">
         I'm drawn to deep technical product work and venture: building things that compound, then backing founders who do the same.
+      </p>
+      <p className="text-neutral-400 text-base mb-3">
+        Work with me:{" "}
+        <a className="underline" href="https://fracxional.com">fracxional.com</a> for fractional CTO/CPO and AI systems,{" "}
+        <a className="underline" href="https://innxvate.org">innxvate.org</a> for training, and{" "}
+        <a className="underline" href="https://wongshennan.com">wongshennan.com</a> for my CV.
       </p>
       <a
         href="/fracxional-resume.pdf"
