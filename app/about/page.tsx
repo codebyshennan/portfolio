@@ -46,7 +46,7 @@ export default async function AboutPage({
         I'm drawn to deep technical product work and venture: building things that compound, then backing founders who do the same.
       </p>
       <a
-        href="/resume-consulting.pdf"
+        href="/fracxional-resume.pdf"
         download="shen-nan-wong-consulting-resume.pdf"
         target="_blank"
         rel="noopener noreferrer"
